@@ -2,7 +2,7 @@
 
 A Minecraft mod that repairs damaged equipment using energy. The **Repair Station** has five slots, supports item automation, and can be paused with redstone.
 
-[CurseForge description](curseforge.md) · [GitHub releases](https://github.com/UpperMoon0/Powered-Repair/releases) · [Issues](https://github.com/UpperMoon0/Powered-Repair/issues)
+[CurseForge description](CURSEFORGE.md) · [GitHub releases](https://github.com/UpperMoon0/Powered-Repair/releases) · [Issues](https://github.com/UpperMoon0/Powered-Repair/issues)
 
 ## How it works
 
