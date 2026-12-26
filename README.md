@@ -74,12 +74,8 @@ python tools/preview.py
 
 On Windows, the root Gradle launcher is `gradlew.bat`. Build tools accept version-specific `JAVA_HOME_8_X64`, `JAVA_HOME_17_X64`, and `JAVA_HOME_21_X64` (or `JAVA8_HOME`-style alternatives). Use `-PdevMods=false` on an individual module wrapper to skip development utilities.
 
-For screenshots and model implementation details, see [the UI documentation](docs/station-design.md). For what has actually been tested, see [the verification record](VERIFICATION.md).
+For screenshots and model implementation details, see [the UI documentation](docs/station-design.md).
 
 ## Releases
 
 Powered Repair `0.1.0` is available as a **Release** for six supported versions. [View the published JARs and checksums](https://github.com/UpperMoon0/Powered-Repair/releases/tag/v0.1.0).
-
-CI and publication are managed in [NsTut-CICD](https://github.com/UpperMoon0/NsTut-CICD). A reviewed release request pins the source commit, successful Jenkins build, version, and release channel. Publication checks the build and artifact hashes, then publishes the six corresponding files to CurseForge project **1791835** and GitHub. Builds do not publish just because a commit or tag appears.
-
-The publisher keeps per-file receipts and blocks duplicate uploads after an uncertain response. See the [release process](https://github.com/UpperMoon0/NsTut-CICD/blob/main/jenkins/minecraft-mods/releases.md) for maintenance details.
